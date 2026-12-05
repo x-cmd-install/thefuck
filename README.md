@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 98,023 · **Forks**: 3,971 · **Open issues**: 800 · **Contributors**: 179
+- **Stars**: 98,018 · **Forks**: 3,971 · **Open issues**: 800 · **Contributors**: 179
 
 ## Totals (cumulative)
 
@@ -56,28 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 4 | 0 | 2 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 7 | 0 | 8 | 0 |
-| 90d | 2026-09-05 | 0 | 0 | 10 | 0 | 12 | 0 |
-| last180d | 2026-06-07 | 0 | 0 | 15 | 0 | 16 | 0 |
-| 360d | 2025-12-09 | 0 | 0 | 55 | 3 | 29 | 0 |
-| last720d | 2024-12-14 | 0 | 0 | 70 | 5 | 62 | 0 |
-
-## Distribution status
-
-Reported by **66** distros on [repology.org](https://repology.org/project/thefuck). **52** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.32` | ✅ latest |
-| Debian 14 | `3.32` | ✅ latest |
-| Debian 13 | `3.32` | ✅ latest |
-| Ubuntu 26.04 LTS | `3.32` | ✅ latest |
-| Ubuntu 24.04 LTS | `3.29` | ⚠️ outdated |
-| Arch | `3.32` | ✅ latest |
-| Homebrew | `3.32` | ✅ latest |
-| Fedora rawhide | `3.32` | ✅ latest |
-| Alpine edge | `3.32` | ✅ latest |
+| 30d | 2026-11-05 | 0 | 0 | 4 | 0 | 2 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 7 | 0 | 8 | 0 |
+| 90d | 2026-09-06 | 0 | 0 | 10 | 0 | 12 | 0 |
+| last180d | 2026-06-08 | 0 | 0 | 15 | 0 | 16 | 0 |
+| 360d | 2025-12-10 | 0 | 0 | 55 | 3 | 29 | 0 |
+| last720d | 2024-12-15 | 0 | 0 | 70 | 5 | 61 | 0 |
 
 ## Improve this data
 
@@ -88,4 +72,4 @@ Install metadata for thefuck lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:42:37Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:05:54Z._

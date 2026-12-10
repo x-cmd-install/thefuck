@@ -1,23 +1,3 @@
-- repo: chromebrew
-  srcname: thefuck
-  visiblename: thefuck
-  version: "3.31"
-  origversion: null
-  status: outdated
-  summary: Thef*ck is a magnificent app which corrects your previous console command.
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: thefuck
-  binname: thefuck
-  visiblename: thefuck
-  version: "3.32"
-  origversion: 3.32-r2
-  status: newest
-  summary: Command-line tool to correct errors in shell commands
-  licenses:
-    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: thefuck
@@ -92,9 +72,20 @@
   binname: thefuck
   visiblename: thefuck
   version: "3.32"
-  origversion: 3.32-13
+  origversion: 3.32-14
   status: newest
   summary: Magnificent app which corrects your previous console command
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: thefuck
+  binname: thefuck
+  visiblename: thefuck
+  version: "3.32"
+  origversion: 3.32-r2
+  status: newest
+  summary: Command-line tool to correct errors in shell commands
   licenses:
     - MIT
 - repo: chimera
@@ -117,6 +108,15 @@
   origversion: 3.32-r2
   status: newest
   summary: Command-line tool to correct errors in shell commands (Python bytecode)
+  licenses:
+    - MIT
+- repo: chromebrew
+  srcname: thefuck
+  visiblename: thefuck
+  version: "3.31"
+  origversion: null
+  status: outdated
+  summary: Thef*ck is a magnificent app which corrects your previous console command.
   licenses:
     - MIT
 - repo: debian_13
@@ -441,7 +441,7 @@
   binname: thefuck
   visiblename: thefuck
   version: "3.32"
-  origversion: 3.32-13
+  origversion: 3.32-14
   status: newest
   summary: Magnificent app which corrects your previous console command
   licenses:
@@ -724,20 +724,6 @@
   categories:
     - misc
   vulnerable: true
-- repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: thefuck
-  binnames:
-    - thefuck
-  visiblename: thefuck
-  version: "3.29"
-  origversion: 3.29-0.3ubuntu1
-  status: outdated
-  maintainers:
-    - alessio@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
 - repo: pardus_21
   subrepo: main
   srcname: thefuck
@@ -830,6 +816,20 @@
   visiblename: thefuck
   version: "3.29"
   origversion: 3.29-0.3
+  status: outdated
+  maintainers:
+    - alessio@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: thefuck
+  binnames:
+    - thefuck
+  visiblename: thefuck
+  version: "3.29"
+  origversion: 3.29-0.3ubuntu1
   status: outdated
   maintainers:
     - alessio@debian.org

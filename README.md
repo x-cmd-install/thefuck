@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 98,170 · **Forks**: 3,977 · **Open issues**: 802 · **Contributors**: 179
+- **Stars**: 98,190 · **Forks**: 3,975 · **Open issues**: 802 · **Contributors**: 179
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 482 · **Open PRs**: 159 · **Closed issues**: 483 · **Open issues**: 319 · **Commits**: 1651
+- **Releases**: 17 · **Merged PRs**: 482 · **Open PRs**: 159 · **Closed issues**: 484 · **Open issues**: 318 · **Commits**: 1651
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 5 | 0 | 4 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 8 | 0 | 10 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 11 | 0 | 11 | 0 |
-| last180d | 2026-06-13 | 0 | 0 | 16 | 0 | 18 | 0 |
-| 360d | 2025-12-15 | 0 | 0 | 55 | 3 | 31 | 0 |
-| last720d | 2024-12-20 | 0 | 0 | 71 | 5 | 62 | 0 |
+| 30d | 2026-11-11 | 0 | 0 | 5 | 0 | 4 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 8 | 0 | 10 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 11 | 0 | 11 | 0 |
+| last180d | 2026-06-14 | 0 | 0 | 16 | 0 | 18 | 0 |
+| 360d | 2025-12-16 | 0 | 0 | 55 | 3 | 31 | 0 |
+| last720d | 2024-12-21 | 0 | 0 | 70 | 5 | 62 | 0 |
 
 ## Distribution status
 
@@ -88,4 +88,4 @@ Install metadata for thefuck lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:00:00Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:35:25Z._

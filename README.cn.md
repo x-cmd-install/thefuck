@@ -46,7 +46,7 @@ x install thefuck
 
 ## 流行度
 
-- **Star**: 98,238 · **Fork**: 3,974 · **开放 issue**: 803 · **贡献者**: 179
+- **Star**: 98,254 · **Fork**: 3,974 · **开放 issue**: 803 · **贡献者**: 179
 
 ## 累计统计
 
@@ -56,27 +56,12 @@ x install thefuck
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 3 | 0 | 5 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 6 | 0 | 11 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 9 | 0 | 12 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 14 | 0 | 18 | 0 |
-| 360d | 2025-12-19 | 0 | 0 | 53 | 3 | 32 | 0 |
-| last720d | 2024-12-24 | 0 | 0 | 68 | 5 | 60 | 0 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/thefuck) 上共有 **64** 个发行版报告此项目。**50** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `3.32` | ✅ latest |
-| Debian 13 | `3.32` | ✅ latest |
-| Ubuntu 26.04 LTS | `3.32` | ✅ latest |
-| Ubuntu 24.04 LTS | `3.29` | ⚠️ outdated |
-| Arch | `3.32` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `3.32` | ✅ latest |
-| Alpine edge | `3.32` | ✅ latest |
+| 30d | 2026-11-15 | 0 | 0 | 3 | 0 | 5 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 6 | 0 | 11 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 8 | 0 | 12 | 0 |
+| last180d | 2026-06-18 | 0 | 0 | 13 | 0 | 18 | 0 |
+| 360d | 2025-12-20 | 0 | 0 | 53 | 3 | 32 | 0 |
+| last720d | 2024-12-25 | 0 | 0 | 68 | 5 | 60 | 0 |
 
 ## 改进这些数据
 
@@ -87,4 +72,4 @@ thefuck 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T13:30:12Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T19:12:31Z._

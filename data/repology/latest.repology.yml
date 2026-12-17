@@ -1,30 +1,3 @@
-- repo: nix_stable_24_05
-  srcname: thefuck
-  visiblename: thefuck
-  version: "3.32"
-  origversion: null
-  status: newest
-  summary: Magnificent app which corrects your previous console command
-  maintainers:
-    - marcus@means.no
-  licenses:
-    - MIT
-- repo: chromebrew
-  srcname: thefuck
-  visiblename: thefuck
-  version: "3.31"
-  origversion: null
-  status: outdated
-  summary: Thef*ck is a magnificent app which corrects your previous console command.
-  licenses:
-    - MIT
-- repo: homebrew
-  srcname: thefuck
-  visiblename: thefuck
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Programmatically correct mistyped console commands
 - repo: alpine_edge
   subrepo: testing
   srcname: thefuck
@@ -137,6 +110,15 @@
   summary: Command-line tool to correct errors in shell commands (Python bytecode)
   licenses:
     - MIT
+- repo: chromebrew
+  srcname: thefuck
+  visiblename: thefuck
+  version: "3.31"
+  origversion: null
+  status: outdated
+  summary: Thef*ck is a magnificent app which corrects your previous console command.
+  licenses:
+    - MIT
 - repo: debian_13
   subrepo: trixie/main
   srcname: thefuck
@@ -145,6 +127,19 @@
   visiblename: thefuck
   version: "3.32"
   origversion: 3.32-0.3
+  status: newest
+  maintainers:
+    - alessio@debian.org
+  categories:
+    - misc
+- repo: debian_14
+  subrepo: forky/main
+  srcname: thefuck
+  binnames:
+    - thefuck
+  visiblename: thefuck
+  version: "3.32"
+  origversion: 3.32-0.5
   status: newest
   maintainers:
     - alessio@debian.org
@@ -357,6 +352,26 @@
   origversion: null
   status: newest
   summary: Programmatically correct mistyped console commands
+- repo: homebrew
+  srcname: thefuck
+  visiblename: thefuck
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Programmatically correct mistyped console commands
+- repo: kali_rolling
+  subrepo: main
+  srcname: thefuck
+  binnames:
+    - thefuck
+  visiblename: thefuck
+  version: "3.32"
+  origversion: 3.32-0.5
+  status: newest
+  maintainers:
+    - alessio@debian.org
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: app-shells/thefuck
   visiblename: app-shells/thefuck
@@ -415,7 +430,7 @@
   binname: thefuck
   visiblename: thefuck
   version: "3.32"
-  origversion: 3.32-13
+  origversion: 3.32-14
   status: newest
   summary: Magnificent app which corrects your previous console command
   licenses:
@@ -429,6 +444,17 @@
   origversion: 3.32-14
   status: newest
   summary: Magnificent app which corrects your previous console command
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: thefuck
+  visiblename: thefuck
+  version: "3.32"
+  origversion: null
+  status: newest
+  summary: Magnificent app which corrects your previous console command
+  maintainers:
+    - marcus@means.no
   licenses:
     - MIT
 - repo: nix_stable_24_11
@@ -466,7 +492,7 @@
   categories:
     - Unspecified
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: thefuck
   binnames:
     - thefuck
@@ -479,7 +505,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: thefuck
   binnames:
     - thefuck

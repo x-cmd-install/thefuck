@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 98,296 · **Forks**: 3,974 · **Open issues**: 803 · **Contributors**: 179
+- **Stars**: 98,298 · **Forks**: 3,973 · **Open issues**: 803 · **Contributors**: 179
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 1 | 0 | 4 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 5 | 0 | 11 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 6 | 0 | 11 | 0 |
-| last180d | 2026-06-23 | 0 | 0 | 12 | 0 | 17 | 0 |
-| 360d | 2025-12-25 | 0 | 0 | 52 | 3 | 32 | 0 |
-| last720d | 2024-12-30 | 0 | 0 | 66 | 5 | 59 | 0 |
+| 30d | 2026-11-21 | 0 | 0 | 1 | 0 | 4 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 5 | 0 | 11 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 5 | 0 | 11 | 0 |
+| last180d | 2026-06-24 | 0 | 0 | 12 | 0 | 17 | 0 |
+| 360d | 2025-12-26 | 0 | 0 | 51 | 3 | 32 | 0 |
+| last720d | 2024-12-31 | 0 | 0 | 66 | 5 | 59 | 0 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for thefuck lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:30:51Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T04:57:23Z._

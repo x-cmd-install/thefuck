@@ -1,3 +1,53 @@
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: thefuck
+  binnames:
+    - thefuck
+  visiblename: thefuck
+  version: "3.32"
+  origversion: 3.32-0.3
+  status: newest
+  maintainers:
+    - alessio@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: thefuck
+  binnames:
+    - thefuck
+  visiblename: thefuck
+  version: "3.32"
+  origversion: 3.32-0.3
+  status: newest
+  maintainers:
+    - alessio@debian.org
+  categories:
+    - misc
+- repo: chimera
+  subrepo: user
+  srcname: thefuck
+  binname: thefuck-doc
+  visiblename: thefuck-doc
+  version: "3.32"
+  origversion: 3.32-r3
+  status: newest
+  summary: Command-line tool to correct errors in shell commands (documentation)
+  licenses:
+    - MIT
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: thefuck
+  binnames:
+    - thefuck
+  visiblename: thefuck
+  version: "3.32"
+  origversion: 3.32-0.3
+  status: newest
+  maintainers:
+    - alessio@debian.org
+  categories:
+    - utils
 - repo: alpine_edge
   subrepo: testing
   srcname: thefuck
@@ -83,20 +133,9 @@
   binname: thefuck
   visiblename: thefuck
   version: "3.32"
-  origversion: 3.32-r2
+  origversion: 3.32-r3
   status: newest
   summary: Command-line tool to correct errors in shell commands
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: thefuck
-  binname: thefuck-doc
-  visiblename: thefuck-doc
-  version: "3.32"
-  origversion: 3.32-r2
-  status: newest
-  summary: Command-line tool to correct errors in shell commands (documentation)
   licenses:
     - MIT
 - repo: chimera
@@ -105,7 +144,7 @@
   binname: thefuck-pycache
   visiblename: thefuck-pycache
   version: "3.32"
-  origversion: 3.32-r2
+  origversion: 3.32-r3
   status: newest
   summary: Command-line tool to correct errors in shell commands (Python bytecode)
   licenses:
@@ -419,7 +458,7 @@
   binname: thefuck
   visiblename: thefuck
   version: "3.32"
-  origversion: 3.32-13
+  origversion: 3.32-14
   status: newest
   summary: Magnificent app which corrects your previous console command
   licenses:
@@ -491,45 +530,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: parrot
-  subrepo: parrot/main
-  srcname: thefuck
-  binnames:
-    - thefuck
-  visiblename: thefuck
-  version: "3.32"
-  origversion: 3.32-0.3
-  status: newest
-  maintainers:
-    - alessio@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: thefuck
-  binnames:
-    - thefuck
-  visiblename: thefuck
-  version: "3.32"
-  origversion: 3.32-0.3
-  status: newest
-  maintainers:
-    - alessio@debian.org
-  categories:
-    - misc
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: thefuck
-  binnames:
-    - thefuck
-  visiblename: thefuck
-  version: "3.32"
-  origversion: 3.32-0.3
-  status: newest
-  maintainers:
-    - alessio@debian.org
-  categories:
-    - utils
 - repo: pypi
   srcname: thefuck
   binname: thefuck
@@ -682,6 +682,34 @@
     - alessio@debian.org
   categories:
     - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: thefuck
+  binnames:
+    - thefuck
+  visiblename: thefuck
+  version: "3.29"
+  origversion: 3.29-0.3ubuntu1
+  status: outdated
+  maintainers:
+    - alessio@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: thefuck
+  binnames:
+    - thefuck
+  visiblename: thefuck
+  version: "3.29"
+  origversion: 3.29-0.3
+  status: outdated
+  maintainers:
+    - alessio@debian.org
+  categories:
+    - utils
+  vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
   srcname: thefuck
@@ -737,20 +765,6 @@
     - alessio@debian.org
   categories:
     - misc
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: thefuck
-  binnames:
-    - thefuck
-  visiblename: thefuck
-  version: "3.29"
-  origversion: 3.29-0.3
-  status: outdated
-  maintainers:
-    - alessio@debian.org
-  categories:
-    - utils
   vulnerable: true
 - repo: raspbian_oldstable
   subrepo: main
@@ -816,20 +830,6 @@
   visiblename: thefuck
   version: "3.29"
   origversion: 3.29-0.3
-  status: outdated
-  maintainers:
-    - alessio@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: thefuck
-  binnames:
-    - thefuck
-  visiblename: thefuck
-  version: "3.29"
-  origversion: 3.29-0.3ubuntu1
   status: outdated
   maintainers:
     - alessio@debian.org

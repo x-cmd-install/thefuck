@@ -36,38 +36,22 @@ Total: **12,853** lines of code across **420** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 98,379 · **Forks**: 3,989 · **Open issues**: 804 · **Contributors**: 179
+- **Stars**: 98,380 · **Forks**: 3,990 · **Open issues**: 804 · **Contributors**: 179
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 482 · **Open PRs**: 158 · **Closed issues**: 484 · **Open issues**: 320 · **Commits**: 1651
+- **Releases**: 17 · **Merged PRs**: 482 · **Open PRs**: 161 · **Closed issues**: 484 · **Open issues**: 320 · **Commits**: 1651
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 5 | 0 | 4 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 8 | 0 | 6 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 9 | 0 | 12 | 0 |
-| last180d | 2026-07-04 | 0 | 0 | 15 | 0 | 18 | 0 |
-| 360d | 2026-01-05 | 0 | 0 | 54 | 3 | 33 | 0 |
-| last720d | 2025-01-10 | 0 | 0 | 69 | 5 | 57 | 0 |
-
-## Distribution status
-
-Reported by **66** distros on [repology.org](https://repology.org/project/thefuck). **52** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.32` | ✅ latest |
-| Debian 14 | `3.32` | ✅ latest |
-| Debian 13 | `3.32` | ✅ latest |
-| Ubuntu 26.04 LTS | `3.32` | ✅ latest |
-| Ubuntu 24.04 LTS | `3.29` | ⚠️ outdated |
-| Arch | `3.32` | ✅ latest |
-| Homebrew | `3.32` | ✅ latest |
-| Fedora rawhide | `3.32` | ✅ latest |
-| Alpine edge | `3.32` | ✅ latest |
+| 30d | 2026-12-02 | 0 | 0 | 7 | 0 | 4 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 10 | 0 | 6 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 12 | 0 | 12 | 0 |
+| last180d | 2026-07-05 | 0 | 0 | 18 | 0 | 18 | 0 |
+| 360d | 2026-01-06 | 0 | 0 | 57 | 3 | 33 | 0 |
+| last720d | 2025-01-11 | 0 | 0 | 72 | 5 | 57 | 0 |
 
 ## Improve this data
 
@@ -78,4 +62,4 @@ Install metadata for thefuck lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T05:49:23Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:11:58Z._

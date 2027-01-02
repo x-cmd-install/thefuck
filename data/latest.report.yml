@@ -7,7 +7,7 @@ about:
   latestVersion: "3.32"
   latestRelease: "3.32"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:11:35Z
+  collectedAt: 2027-01-02T05:39:23Z
 timeline:
   created: 2015-04-08
   lastCommit: 2024-01-25
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2022-01-02
   lastPrerelease: 
 popularity:
-  star: 98380
+  star: 98379
   watcher: 857
-  fork: 3990
+  fork: 3989
   release: 17
   contributor: 179
   pullRequest: 795
@@ -31,7 +31,7 @@ language:
 totalBytes: 545550
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 7
@@ -39,7 +39,7 @@ recent:
     openIssue: 4
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 10
@@ -47,7 +47,7 @@ recent:
     openIssue: 6
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 12
@@ -55,7 +55,7 @@ recent:
     openIssue: 12
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 18
@@ -63,7 +63,7 @@ recent:
     openIssue: 18
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
     openPR: 57
@@ -71,7 +71,7 @@ recent:
     openIssue: 33
     commit: 0
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 0
     openPR: 72
@@ -87,7 +87,7 @@ total:
   commit: 1651
 ---
 path: /home/runner/.x-repo/github.com/nvbn/thefuck
-collectedAt: 2027-01-01T06:11:36Z
+collectedAt: 2027-01-02T05:39:23Z
 loc:
   Python:
     code: 12790
